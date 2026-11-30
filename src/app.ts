@@ -20,6 +20,7 @@ import beaconRouter from './routes/beacon';
 import greetingRouter from './routes/greeting';
 import compassRouter from './routes/compass';
 import harborRouter from './routes/harbor';
+import lanternRouter from './routes/lantern';
 
 const app = express();
 app.use('/', indexRouter);
@@ -43,5 +44,6 @@ app.use('/beacon', beaconRouter);
 app.use('/greeting', greetingRouter);
 app.use('/compass', compassRouter);
 app.use('/harbor', harborRouter);
+app.use('/lantern', lanternRouter);
 
 export default app;
