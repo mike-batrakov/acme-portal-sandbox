@@ -21,6 +21,7 @@ import greetingRouter from './routes/greeting';
 import compassRouter from './routes/compass';
 import harborRouter from './routes/harbor';
 import lanternRouter from './routes/lantern';
+import meadowRouter from './routes/meadow';
 
 const app = express();
 app.use('/', indexRouter);
@@ -45,5 +46,6 @@ app.use('/greeting', greetingRouter);
 app.use('/compass', compassRouter);
 app.use('/harbor', harborRouter);
 app.use('/lantern', lanternRouter);
+app.use('/meadow', meadowRouter);
 
 export default app;
